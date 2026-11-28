@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Branden Chen, I am currently a student at Kennesaw State University, pursuing a degree in Computer Science and a Minor in Mathematics.
+My name is Branden Chen, I am currently a student at Georgia Tech, pursuing my master's in Analytics: Computational Data Analysis.
 
 - 🔭 Im currently working on my personal blog. 
 - 🌱 I’m currently learning AI Agentic Flows, R, and more heavy statistical methods
